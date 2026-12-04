@@ -6,6 +6,8 @@ __pycache__/
 .DS_Store
 *.pth
 *.pt
+*.pdf
+*.docx
 
 # Datasets
 **/data/
@@ -23,3 +25,5 @@ Claude outputs/
 data
 datasets
 course-materials*.synctex.gz
+Slides/
+Audios/

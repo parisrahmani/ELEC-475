@@ -1,0 +1,57 @@
+{
+ "cfg": {
+  "BACKBONE": "facebook/dinov3-vits16-pretrain-lvd1689m",
+  "TRAIN_BLOCKS": 12,
+  "HIDDEN_DIM": 1024,
+  "AUG": "strong",
+  "LOSS": "triplet_cls",
+  "TRIPLET_MARGIN": 0.2,
+  "CLS_WEIGHT": 1.0,
+  "EPOCHS": null,
+  "BATCH_SIZE": 128,
+  "LR_HEAD": 0.001,
+  "LR_BACKBONE": 2e-05,
+  "WEIGHT_DECAY": 0.05,
+  "WARMUP_STEPS": 100,
+  "TEMP_INIT": 0.07,
+  "SEED": 0,
+  "RUN_TAG": "augstrong_tripletcls",
+  "QUICK_RUN": false,
+  "COMMIT": "195844d",
+  "SAVE_TO_DRIVE": true,
+  "DRIVE_DIR": "/content/drive/MyDrive/ColabNotebooks/ELEC-475-Tien",
+  "CACHE_DIR": "/content/drive/MyDrive/ColabNotebooks/ELEC-475-Tien/cache",
+  "LOCAL_ZIP": "",
+  "STUDENT_ZIP_ID": "1VzzfJdszuVJTyxpefE93C9sP8soIe-q1",
+  "DATA_DIR": "/content/data",
+  "RUNS_DIR": "",
+  "NUM_WORKERS": 0,
+  "QUICK_CLASSES": 20
+ },
+ "hardware": "Tesla T4",
+ "train_minutes": 34.326796452204384,
+ "epochs": 20,
+ "test": {
+  "s2p_cat": {
+   "1": 73.63539934158325,
+   "5": 91.30895733833313,
+   "10": 94.71383094787598
+  },
+  "s2p_inst": {
+   "1": 14.586645364761353,
+   "5": 48.96661341190338,
+   "10": 68.50821375846863
+  },
+  "p2s_cat": {
+   "1": 75.19999742507935,
+   "5": 89.2799973487854,
+   "10": 93.12000274658203
+  },
+  "p2s_inst": {
+   "1": 21.199999749660492,
+   "5": 53.200000524520874,
+   "10": 69.84000205993652
+  }
+ },
+ "class_acc": 81.4785361289978
+}
